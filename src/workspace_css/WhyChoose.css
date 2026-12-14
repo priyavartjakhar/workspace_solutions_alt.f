@@ -1,0 +1,114 @@
+.wps-why-section {
+  background-color: #f9f9f9;
+  padding: 0.5rem 8%;
+  animation: wps-fadeInUp 1s ease-in-out;
+}
+
+.wps-why-container {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.wps-why-heading {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #2d2e2e;
+  margin-bottom: 3rem;
+}
+
+.wps-highlight-red {
+  color: #e15252;
+}
+
+.wps-why-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.wps-why-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+  background-color: #ffffff;
+  padding: 1.2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.wps-why-item:hover {
+  transform: translateY(-4px);
+}
+
+.wps-why-icon {
+  font-size: 1.8rem;
+  color: #e15252;
+  flex-shrink: 0;
+}
+
+.wps-why-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2d2e2e;
+  line-height: 1.4;
+  margin-top: 0px;
+}
+
+.wps-why-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.wps-why-btn {
+  padding: 0.75rem 1.8rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background-color: #e15252;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.wps-why-btn:hover {
+  background-color: #c44141;
+}
+
+.wps-why-btn.secondary {
+  background-color: #000000;
+}
+
+.wps-why-btn.secondary:hover {
+  background-color: #333333;
+}
+
+@media (max-width: 768px) {
+  .wps-why-list {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .wps-why-item {
+    padding: 1rem;
+  }
+}
+
+@keyframes wps-fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

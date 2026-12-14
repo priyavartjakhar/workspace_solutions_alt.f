@@ -1,0 +1,468 @@
+
+/* Wrapper */
+.wps-hero-wrapper {
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  background: #ffffff;
+}
+
+/* Hero Section Background */
+.wps-hero-section {
+  position: relative;
+  min-height: 90vh;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+  z-index: 0;
+  
+}
+
+/* Flipped background image */
+.wps-hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('./bg.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transform: scaleX(-1);
+  z-index: -2;
+}
+
+/* Dark overlay */
+.wps-hero-section::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.45);
+  z-index: -1;
+}
+
+/* Flex Container */
+.wps-hero-flex {
+  display: flex;
+  gap: 4rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 1280px;
+  z-index: 2;
+  position: relative;
+}
+
+/* Left Side */
+.wps-hero-content {
+  flex: 1;
+  min-width: 300px;
+  margin-top: 100px;
+}
+
+.wps-hero-content h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.wps-subtitle {
+  font-size: 18px;
+  margin-bottom: 2rem;
+  color: #f3e6dc;
+}
+
+/* CTA Buttons */
+.wps-cta-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.wps-cta-button {
+  padding: 0.8rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.wps-cta-button.primary {
+  background: linear-gradient(to right, #d36161, #e15252);
+  color: white;
+}
+
+.wps-cta-button.primary:hover {
+  background: linear-gradient(to right, #b92b2b, #b12f2f);
+}
+
+.wps-cta-button.secondary {
+  background: transparent;
+  border: 2px solid white;
+  color: white;
+}
+
+.wps-cta-button.secondary:hover {
+  background: white;
+  color: #111;
+}
+
+/* Form Container */
+.wps-quick-form-box {
+  background: #f0f0f0;
+  border-radius: 16px;
+  padding: 40px 30px;
+  width: 100%;
+  max-width: 440px;
+  color: #2c2c2c;
+  font-family: 'Segoe UI', sans-serif;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+  margin-bottom: 32px;
+}
+
+.wps-quick-form-box h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+  color: #111;
+}
+
+.wps-quick-form-box .wps-subtitle {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1.5rem;
+}
+
+/* Form Group */
+.wps-form-group {
+  margin-bottom: 1.2rem;
+}
+
+.wps-form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.wps-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.wps-options button {
+  margin: 4px;
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 14px;
+  color: #333;
+  transition: all 0.2s;
+}
+
+.wps-options button:hover {
+  background-color: rgba(0, 0, 0, 0.07);
+}
+
+.wps-options button.selected {
+  background-color: #e15252;
+  color: #fff;
+  border-color: #e15252;
+}
+
+.wps-double-input {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.wps-double-input input {
+  width: 94%;
+}
+
+input,
+select {
+  width: 95%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+input::placeholder,
+select {
+  color: #666;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #e15252;
+  background-color: rgba(0, 0, 0, 0.08);
+}
+
+.wps-submit-button {
+  background-color: #e15252;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(225, 82, 82, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.3s ease, background-color 0.3s;
+  width: 100%;
+}
+
+.wps-submit-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(225, 82, 82, 0.4);
+}
+
+.wps-spinner {
+  border: 3px solid #fff;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  animation: spin 0.8s linear infinite;
+  margin: auto;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.wps-success-toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #e15252;
+  color: #fff;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  animation: slideUp 0.4s ease, fadeOut 0.4s ease 2.6s forwards;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateX(-50%) translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(-50%) translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+}
+
+/* Responsive Media Queries - untouched but apply wps- prefix to selectors */
+@media (max-width: 992px) {
+  .wps-hero-flex {
+    flex-direction: column;
+    align-items: center;
+  }
+  .wps-hero-content,
+  .wps-quick-form-box {
+    width: 100%;
+    margin-bottom: 32px;
+  }
+  .wps-hero-content h1 {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1441px) {
+  .wps-hero-section {
+    padding: 0 10%;
+  }
+  .wps-hero-content h1 {
+    font-size: 4rem;
+  }
+  .wps-cta-button {
+    font-size: 1.3rem;
+    padding: 1rem 2.5rem;
+  }
+  .wps-quick-form-box {
+    padding: 2rem 2rem;
+  }
+}
+
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .wps-hero-content h1 {
+    font-size: 3.2rem;
+  }
+  .wps-cta-button {
+    font-size: 1.1rem;
+    padding: 0.9rem 2.2rem;
+  }
+  .wps-quick-form-box {
+    padding: 2.5rem 2rem;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .wps-hero-content h1 {
+    font-size: 2.8rem;
+  }
+  .wps-hero-content {
+    margin-top: 140px;
+  }
+  .wps-cta-button {
+    font-size: 1rem;
+  }
+  .wps-quick-form-box {
+    max-width: 420px;
+    padding: 2rem;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .wps-hero-content h1 {
+    font-size: 2.4rem;
+    text-align: center;
+  }
+  .wps-hero-content {
+    margin-top: 100px;
+    text-align: center;
+  }
+  .wps-cta-buttons {
+    justify-content: center;
+  }
+  .wps-quick-form-box {
+    max-width: 93%;
+  }
+  .wps-double-input {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 575px) {
+  .wps-hero-section {
+    padding: 0 3%;
+  }
+  .wps-hero-content {
+    margin-top: 40px;
+    text-align: center;
+  }
+  .wps-hero-content h1 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+  }
+  .wps-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+    text-align: center;
+  }
+  .wps-cta-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .wps-cta-button {
+    width: 48%;
+    padding: 0.6rem;
+    font-size: 0.95rem;
+  }
+  .wps-quick-form-box {
+    padding: 1rem 0.8rem;
+    box-shadow: none;
+    border-radius: 10px;
+    max-width: 90%;
+  }
+  .wps-form-group label {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+  }
+  .wps-options button {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.8rem;
+    border-radius: 6px;
+  }
+  input,
+  select {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+    border-radius: 6px;
+  }
+  .wps-double-input {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .wps-submit-button {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .wps-hero-content {
+    margin-top: 30px;
+    text-align: center;
+    width: 100%;
+  }
+  .wps-hero-content h1 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+  }
+  .wps-subtitle {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+  .wps-cta-buttons {
+    flex-direction: row;
+    gap: 0.4rem;
+  }
+  .wps-cta-button {
+    font-size: 1rem;
+    padding: 0.6rem 1rem;
+    min-width: 45%;
+  }
+  .wps-quick-form-box {
+    padding: 1rem 0.8rem;
+    width: 92%;
+    border-radius: 8px;
+  }
+  .wps-form-group label {
+    font-size: 0.85rem;
+  }
+  .wps-options button {
+    padding: 0.4rem 0.75rem;
+    font-size: 0.75rem;
+  }
+  input,
+  select {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+  .wps-double-input {
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .wps-submit-button {
+    font-size: 0.9rem;
+    padding: 0.75rem;
+    margin-top: 1rem;
+  }
+}
